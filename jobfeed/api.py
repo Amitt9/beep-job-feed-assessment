@@ -9,8 +9,9 @@ from .feed import load, search
 app = FastAPI(title="Beep Job Feed API", version="1.0.0")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
-    allow_methods=["GET"],
+    allow_origins=[ "https://beep-job-feed-assessment.netlify.app","http://localhost:5173", "http://127.0.0.1:5173"],
+     allow_credentials=False,
+     allow_methods=["GET"],
 )
 DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "jobs.json"
 
