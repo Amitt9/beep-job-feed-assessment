@@ -6,4 +6,5 @@
 - Search results normalize city names and sort by `posted_on` newest first.
 - Added a FastAPI `GET /jobs` endpoint; query parameter `q` maps to `role_contains`.
 - `fresher_only` defaults to true and can be disabled with `?fresher_only=false`.
-- The supplied tests were not modified. No database or authentication was added because the task uses a supplied JSON feed.
+- The supplied tests were not modified; additional edge-case tests were added.
+- No database or authentication was added because the task uses a supplied JSON feed.
