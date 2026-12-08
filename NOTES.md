@@ -1,0 +1,9 @@
+- `normalize_city` used case-sensitive alias lookup; input is now trimmed, whitespace-normalized and case-insensitive.
+- `min_years` selected the last number in an experience range; it now selects the lowest numeric value.
+- `dedupe` compared company, title and city case-sensitively; identity comparison is now case-insensitive and city-alias aware.
+- URLs are not part of duplicate identity, so tracking query parameters cannot make an otherwise identical post appear unique.
+- Added `search()` with optional city, case-insensitive title substring and fresher-only filters.
+- Search results normalize city names and sort by `posted_on` newest first.
+- Added a FastAPI `GET /jobs` endpoint; query parameter `q` maps to `role_contains`.
+- `fresher_only` defaults to true and can be disabled with `?fresher_only=false`.
+- The supplied tests were not modified. No database or authentication was added because the task uses a supplied JSON feed.
