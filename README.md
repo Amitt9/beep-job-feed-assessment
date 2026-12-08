@@ -41,11 +41,11 @@ Open the Vite URL printed in the terminal (normally `http://localhost:5173`). Th
 
 `GET /jobs` returns a JSON array of jobs, newest first. Supported query parameters:
 
-| Parameter | Optional | Description |
-| --- | --- | --- |
-| `city` | Yes | Exact city match; the backend normalizes known aliases and casing. |
-| `q` | Yes | Case-insensitive substring search in job titles. |
-| `fresher_only` | Yes | Boolean; defaults to `true`, set to `false` to include all experience levels. |
+| Parameter      | Optional | Description                                                                   |
+| -------------- | -------- | ----------------------------------------------------------------------------- |
+| `city`         | Yes      | Exact city match; the backend normalizes known aliases and casing.            |
+| `q`            | Yes      | Case-insensitive substring search in job titles.                              |
+| `fresher_only` | Yes      | Boolean; defaults to `true`, set to `false` to include all experience levels. |
 
 Example:
 
